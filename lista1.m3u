@@ -618,6 +618,8 @@ https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8
 https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/U9WYLMU.png" group-title="BRASIL", BRKS TV
 https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/2z4TCI6.png" group-title="BRASIL", LDNEWS TV
+https://stmv3.voxtvhd.com.br/leandroenzo/leandroenzo/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/lJPCdPr.png" group-title="BRASIL", BOTFLIX TV
 https://hls.botflix.tv/tv/main_stream.m3u8?session=b015ac0b-231d-4881-9fc9-1e3adb1723b9
 #EXTINF: -1 tvg-logo="https://imgur.com/1nTvTqu.png" group-title="BRASIL", WEB CANAL BLECAUTE
@@ -676,6 +678,8 @@ https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/pl
 https://live20.bozztv.com/giatvplayout7/giatv-208272/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/aNcmRsQ.png" group-title="BRASIL",TV SANTA
 https://video04.logicahost.com.br/tvsanta/tvsanta/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/N3YCJGD.png" group-title="BRASIL",RADIO TV SERPA
+https://stmv7.voxtvhd.com.br/marcelo9899/marcelo9899/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/2IxUNIj.png" group-title="BRASIL", WEB TV ENTORNO SUL
 https://video01.brascast.com/manoel2072/manoel2072/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/W4ZKNqq.png" group-title="BRASIL",TV METROPOLITANA RIO
@@ -1163,7 +1167,7 @@ https://stmv1.transmissaodigital.com/cidadeverde2/cidadeverde2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/5hwXOGa.png" group-title="ESTUDIO FM", 40 GRAUS FM
 https://radio40graus.brasilstream.com.br/hls/radio40graus/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/Q6W74HE.png" group-title="ESTUDIO FM", DIAMANTINA FM
-https://chapada.brasilstream.com.br/hls/chapada/index.m3u8
+https://chapada.brasilstream.com.br/hls/chapada/index.m3u8 
 #EXTINF:-1 tvg-logo="https://imgur.com/A2ebA0p.png" group-title="ESTUDIO FM", RADIO UIRAPURU
 https://video09.logicahost.com.br/rduirapuru/rduirapuru/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3yIjIKf.jpeg" group-title="ESTUDIO FM",RADIO NOVA ERA
@@ -1182,6 +1186,12 @@ https://56b50ada2d659.streamlock.net/RadioBirikinaTV/livestream/playlist.m3u8?fl
 https://video01.logicahost.com.br/redeblitz/redeblitz/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/Ax9DA34.png" group-title="ESTUDIO FM", TV ANTENA CENTRO
 https://srv1.zcast.com.br/flavio8394/flavio8394/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/AUY5nGb.png" group-title="ESTUDIO FM", RADIO OLINDA FM
+https://video09.logicahost.com.br/radioolinda/radioolinda/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/uibMtdb.png" group-title="ESTUDIO FM", BAHIANA FM
+https://video01.brascast.com/radio8698/radio8698/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/H9zgibn.png" group-title="ESTUDIO FM", RADIO NOVA 92 CARATINGA
+https://stmv3.srvsh.com.br/heliononato9350/heliononato9350/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/uwNQ4SD.png" group-title="ESPORTES", XSPORTS
 https://pb-r54iiecsw1gj5.akamaized.net/XSports.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/uwNQ4SD.png" group-title="ESPORTES", XSPORTS
@@ -1416,6 +1426,10 @@ https://isaocorp.cloudecast.com/toptv/tracks-v1a1/mono.m3u8
 https://video08.logicahost.com.br/fmtvbr/fmtvbr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/ueglYCU.png" group-title="MUSICA", AGITO MAX
 https://stmv2.samcast.com.br/agitomax/agitomax/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/CdRmA7U.png" group-title="MUSICA", ENERGIA TV
+https://srv1.zcast.com.br/pedro1365/pedro1365/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/Rs9eQXH.png" group-title="MUSICA", TV CAJUI WEB
+https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/ziU1F0r.png" group-title="MUSICA", TV CONEXAO REGGAE
 https://stmv5.voxtvhd.com.br/tvconexaoreggae2026/tvconexaoreggae2026/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/EJLk68O.png" group-title="MUSICA",TV UNIAO
@@ -1426,6 +1440,8 @@ https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlis
 https://qwest-jazz-lg.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/Y9y6C1H.png" group-title="MUSICA",LAMORE ROCK SHOW WEB TV
 https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/zKeVpLw.png" group-title="MUSICA",REDE ROCK CLASSIC
+https://stmv5.voxtvhd.com.br/tvrockclassic/tvrockclassic/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/TfbveRb.png" group-title="MUSICA",KISS TV
 https://isaocorp.cloudecast.com/kisstv/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/isq0RYq.png" group-title="MUSICA",ROCKOLA TV
@@ -1570,6 +1586,8 @@ https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/playlist.m3u8
 https://tv.rbti.tv.br/rbti2/540p/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/RYwSgUF.png" group-title="FILMES",NBX PIPOCA
 https://stmv4.voxtvhd.com.br/nbxpipoca/nbxpipoca/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/HG8ckx5.png" group-title="FILMES",SBC STUDIOS
+https://video01.brascast.com/tv411747/tv411747/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/0LRm9Y8.png" group-title="FILMES",CINE CATASTROFE
 https://video05.logicahost.com.br/cinecatastrofe/cinecatastrofe/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/quX5jy5.png" group-title="FILMES",TVNA FILMES
@@ -1723,7 +1741,7 @@ https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Malhacao_Fast_BR/Malhacao_
 #EXTINF:-1 tvg-logo="https://imgur.com/D2yqacm.png" group-title="NOVELAS", TELA BRASIL TV 
 https://stmv.webtvninjas.com.br/mailson6054/mailson6054/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/Onn6SQQ.png" group-title="NOVELAS", REDE NOVELAS
-https://srv3.zcast.com.br/lucas6393/lucas6393/playlist.m3u8
+https://stmv7.voxtvhd.com.br/lucas3274/lucas3274/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/PAztjOl.png" group-title="NOVELAS", NOVELAS PRIME
 https://srv3.zcast.com.br/lucas9425/lucas9425/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/nr4D3UM.png" group-title="NOVELAS", FILM PLUS SHORTS
