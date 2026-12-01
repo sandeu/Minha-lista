@@ -976,6 +976,12 @@ https://stmv2.srvif.com/vicaprotv/vicaprotv/playlist.m3u8
 https://stmv4.voxtvhd.com.br/joseorlando9027/joseorlando9027/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/ft477ET.png" group-title="BRASIL", RNV TV
 https://stmv2.liveplushd.com.br/rnvtv/rnvtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/A7hqJ3c.png" group-title="BRASIL", TV ACAUA TROPICAL
+https://v01.taaqui.org/acauatropical/acauatropical/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/CdRmA7U.png" group-title="BRASIL", ENERGIA TV
+https://srv1.zcast.com.br/pedro1365/pedro1365/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/Rs9eQXH.png" group-title="BRASIL", TV CAJUI WEB
+https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/lFW6DFa.png" group-title="TELEVENDAS", TV GAZIN
 https://video09.logicahost.com.br/tvgazin/tvgazin/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/jamWg47.png" group-title="TELEVENDAS", TV CAR
@@ -1020,8 +1026,6 @@ https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/6a4625d4aba1
 https://jmp2.uk/plu-68b88ae1943f6fb1fb2ad749.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/jECssIV.png" group-title="DESENHOS",BOB ESPONJA
 https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/A7hqJ3c.png" group-title="DESENHOS", TV ACAUA TROPICAL
-https://v01.taaqui.org/acauatropical/acauatropical/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/yNuHhv8.png" group-title="DESENHOS",SBC KIDS
 https://video01.brascast.com/rede1220/rede1220/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/lQ33wPi.png" group-title="DESENHOS", TV ALCANCE
@@ -1432,10 +1436,6 @@ https://isaocorp.cloudecast.com/toptv/tracks-v1a1/mono.m3u8
 https://video08.logicahost.com.br/fmtvbr/fmtvbr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/ueglYCU.png" group-title="MUSICA", AGITO MAX
 https://stmv2.samcast.com.br/agitomax/agitomax/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/CdRmA7U.png" group-title="MUSICA", ENERGIA TV
-https://srv1.zcast.com.br/pedro1365/pedro1365/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/Rs9eQXH.png" group-title="MUSICA", TV CAJUI WEB
-https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/ziU1F0r.png" group-title="MUSICA", TV CONEXAO REGGAE
 https://stmv5.voxtvhd.com.br/tvconexaoreggae2026/tvconexaoreggae2026/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/EJLk68O.png" group-title="MUSICA",TV UNIAO
