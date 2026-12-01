@@ -386,14 +386,6 @@ https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=newkfood
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-masterchef-lgbr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/ngPK6XO.png" group-title="BRASIL", HOMEFUL
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992530&
-#EXTINF:-1 tvg-logo="https://imgur.com/sDDdwH2.png" group-title="BRASIL",FORA TEDIO TV
-https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/u7NX5wl.png" group-title="BRASIL",COMEDY CENTRAL
-https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/vMECFTQ.png" group-title="BRASIL", PORTA DOS FUNDOS
-https://amg00740-sofa-amg00740c22-lg-br-9875.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-portatv-lgbr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/wYyApTk.png" group-title="BRASIL", MR BEAN 
-https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Banijay/MrBeanLiveAction_BR/MrBeanLiveAction.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/A5bFy6W.png" group-title="BRASIL",SMITHSONIAN CHANNEL
 https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/xVV9efO.png" group-title="BRASIL",SOBREVIVI
@@ -504,20 +496,28 @@ https://video10.logicahost.com.br/serieclassic/serieclassic/playlist.m3u8
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/ArLHdA2.png" group-title="BRASIL",TV EXPLOSAO SERIES
 https://srv3.zcast.com.br/edson6164/edson6164/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/s9UKgg0.png" group-title="BRASIL", TODO MUNDO ODEIA O CHRIS
-https://jmp2.uk/plu-6adb6eaf42f9ce5973b8945f.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/iUCteVc.png" group-title="BRASIL", O REI DO BAIRRO
-https://jmp2.uk/plu-6a5520691a435d3dfcda8340.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/jECssIV.png" group-title="BRASIL", TV RETRO
 https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/jECssIV.png" group-title="BRASIL",A FEITICEIRA
 https://jmp2.uk/plu-631fa8dd7f25240007099a40.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/jECssIV.png" group-title="BRASIL",MAC GYVER
 https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/s9UKgg0.png" group-title="BRASIL", TODO MUNDO ODEIA O CHRIS
+https://jmp2.uk/plu-6adb6eaf42f9ce5973b8945f.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/iUCteVc.png" group-title="BRASIL", O REI DO BAIRRO
+https://jmp2.uk/plu-6a5520691a435d3dfcda8340.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/qo5j176.png" group-title="BRASIL",THE NANNY
 https://jmp2.uk/plu-6aa9606aaf45eb18db1928c4.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/jECssIV.png" group-title="BRASIL",ARNOLD
 https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/sDDdwH2.png" group-title="BRASIL",FORA TEDIO TV
+https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/vMECFTQ.png" group-title="BRASIL", PORTA DOS FUNDOS
+https://amg00740-sofa-amg00740c22-lg-br-9875.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-portatv-lgbr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/wYyApTk.png" group-title="BRASIL", MR BEAN 
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Banijay/MrBeanLiveAction_BR/MrBeanLiveAction.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/u7NX5wl.png" group-title="BRASIL",COMEDY CENTRAL
+https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/STcGZA4.png" group-title="BRASIL",COMEDY CLUB
 https://video11.logicahost.com.br/comedyclub/comedyclub/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/bqNcHmx.png" group-title="BRASIL",OS DETETIVES
