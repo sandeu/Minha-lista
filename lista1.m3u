@@ -1012,16 +1012,8 @@ https://cc-0vgk6slyph2cz.akamaized.net/ABCD/Amagi/Banijay/Mr_Bean_BR/Mr_Bean.m3u
 https://jmp2.uk/plu-687007a8ee4155e89a8f6d67.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/YRDKJ6I.png" group-title="DESENHOS", POKEMON
 https://amg01927-amg01927c5-amgplt0728.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg01927-amg01927c5-amgplt0728/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/3wizSOk.png" group-title="DESENHOS", PANTERA COR DE ROSA
-https://jmp2.uk/rok-65f83bbbf7a2eb952b798c96300bb329.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/T6v8HTM.png" group-title="DESENHOS", TELEWEB TV
-https://video01.kshost.com.br:4443/acessweb7837/acessweb7837/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sydBue3.png" group-title="DESENHOS",RETRO CARTOON 
-https://stmv1.video.brstream.com.br/retrotv/retrotv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/sydBue3.png" group-title="DESENHOS",RETRO CARTOON 2
 https://stmv2.srvif.com/rcartoon/rcartoon/playlist.m3u8
-#EXTINF: -1 tvg-logo="https://imgur.com/aTVHiSU.png" group-title="DESENHOS", ANIME TV 2
-https://stv2.ipstm.net:3326/stream/play.m3u8?_=1789779684781
 #EXTINF: -1 tvg-logo="https://imgur.com/L3MdMpK.png" group-title="DESENHOS", JETSONS TV
 https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/jECssIV.png" group-title="DESENHOS",POPEYE
@@ -1040,8 +1032,6 @@ https://video01.brascast.com/rede1220/rede1220/playlist.m3u8
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/yxx1AeT.png" group-title="DESENHOS",TOONCAST WEB TV
 https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/lQ33wPi.png" group-title="DESENHOS", TV ALCANCE
-https://stmv4.voxtvhd.com.br/isac3635/isac3635/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/upYjv2W.png" group-title="DESENHOS",NBX TV KIDS
 https://stmv4.voxtvhd.com.br/bnxkids/bnxkids/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/4GV2Zop.png" group-title="DESENHOS",URBAN KIDS
@@ -1056,8 +1046,6 @@ https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
 https://x1colegal.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/M8KSA6P.png" group-title="DESENHOS",NTOONS
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/i1dQMt3.png" group-title="DESENHOS",TV 131
-https://stmv2.painelvideocast.com.br/5681/5681/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/M6Jclqx.png" group-title="DESENHOS", O SHOW DO GARFIELD
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/6b06840faba16f4fd41bc32d/bunnycontent_main.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/1Hjl9HJ.png" group-title="DESENHOS", INSPETOR BUGIGANGA
