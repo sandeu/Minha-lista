@@ -1553,11 +1553,11 @@ https://jukin-weatherspy-2-br.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/SHSHYQA.png" group-title="INTERNET", WILD EARTH
 https://wildearth-plex.amagi.tv/masterR432p.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/8FEAYfS.png" group-title="INTERNET", NATURESCAPE
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992490
+https://lotus.stingray.com/ads/naturescape-a003-losangeles/lgchannels/master.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/rhmkbvi.png" group-title="INTERNET",NATUREVISION
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992489
 #EXTINF:-1 tvg-logo="https://imgur.com/XLoZXam.png" group-title="INTERNET",ZENLIFE
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992528
+https://lotus.stingray.com/ads/zenlife-zen001-montreal/lgchannels/master.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/aU8Symp.png" group-title="INTERNET",DRONE TV
 https://airvuz-dronetv-1-br.tcl.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/uMBqGAf.png" group-title="INTERNET",THE JAMIE OLIVER CHANNEL
