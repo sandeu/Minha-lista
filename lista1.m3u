@@ -116,6 +116,8 @@ http://200.194.238.229:8383/live/urbantravel/playlist.m3u8
 https://video07.logicahost.com.br/vamborachannel/vamborachannel/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/u8YIUbq.png" group-title="BRASIL",TUOO E VIAGEM TV
 https://tudoeviagem.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/GWIozZJ.png" group-title="BRASIL",VIAJANDO PELO BRASIL
+https://pop.uniquetv.com.br/hls/viajandopelobrasiltv.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/GHGp7O3.png" group-title="BRASIL",REISEN CLUBE TV
 https://pop.uniquetv.com.br/reisenclubetv/video.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/teRJhVJ.png" group-title="BRASIL", TV HISTORIA
@@ -622,6 +624,8 @@ https://isaocorp.cloudecast.com/tv3fronteiras/index.fmp4.m3u8
 https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8
 #EXTINF: -1 tvg-logo="https://imgur.com/davbBNf.png" group-title="BRASIL", REVIVA TV
 https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
+#EXTINF: -1 tvg-logo="https://imgur.com/cf6CUbU.png" group-title="BRASIL", CANAL N
+https://stmv.webtvninjas.com.br/canaln5188/canaln5188/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/U9WYLMU.png" group-title="BRASIL", BRKS TV
 https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/2z4TCI6.png" group-title="BRASIL", LDNEWS TV
@@ -996,6 +1000,10 @@ https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
 https://video11.logicahost.com.br/megabrejo/megabrejo/main_stream.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/xUGg0tc.png" group-title="BRASIL", VIVA VIDA TV
 https://stmv1.srvif.com/vivavida/vivavida/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/jtLDyKS.png" group-title="BRASIL", TVCC
+https://video10.logicahost.com.br/culturaltvhd/culturaltvhd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/1TQOiUB.png" group-title="BRASIL", CACHOEIRINHA STREAMING
+https://srv3.zcast.com.br/clictribuna/clictribuna/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/lFW6DFa.png" group-title="TELEVENDAS", TV GAZIN
 https://video09.logicahost.com.br/tvgazin/tvgazin/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/jamWg47.png" group-title="TELEVENDAS", TV CAR
@@ -1243,7 +1251,13 @@ https://pop2.uniquetv.com.br/hls/uniquesports3.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/XCpZ0Iy.png" group-title="ESPORTES",RS NEWS WEB TV
 https://video01.logicahost.com.br/rsnewswebtv/rsnewswebtv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/XCpZ0Iy.png" group-title="ESPORTES",RS NEWS WEB TV 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
+https://video07.logicahost.com.br/rssports02/rssports02/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/XCpZ0Iy.png" group-title="ESPORTES",RS NEWS WEB TV 3
+https://video07.logicahost.com.br/rssports03/rssports03/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/XCpZ0Iy.png" group-title="ESPORTES",RS NEWS WEB TV 4
+https://video07.logicahost.com.br/rssports04/rssports04/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/XCpZ0Iy.png" group-title="ESPORTES",RS NEWS WEB TV 5
+https://video07.logicahost.com.br/rssports05/rssports05/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/gQGj3FY.png" group-title="ESPORTES", ESPORTES BRASILIA
 https://a.cdni.live/radioesporte/radioesporte/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/sYRRJ73.png" group-title="ESPORTES", WOO HOO SURF
@@ -1274,6 +1288,8 @@ https://ed9e7add.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYn
 https://b25a2627.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfQWNlbGVyYWRvc19ITFM/master.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/bctO59j.png" group-title="ESPORTES",DRIVE CHANNEL
 https://stmv1.voxplayer.com.br/drivechannel/drivechannel/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/T8S9ubp.png" group-title="ESPORTES",NASCAR CHANNEL
+https://amg00115-amg00115c1-nascar-northamerica-6927.playouts.now.amagi.tv/playlist1080p-cc.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/S8hhpxN.png" group-title="ESPORTES", MTR SPT 1
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-tcl-ideo/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/DSlyNO8.png" group-title="ESPORTES",SPEEDVISION TV
@@ -1590,6 +1606,8 @@ https://stmv4.voxtvhd.com.br/nbxpipoca/nbxpipoca/playlist.m3u8
 https://video01.brascast.com/tv411747/tv411747/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/0LRm9Y8.png" group-title="FILMES",CINE CATASTROFE
 https://video05.logicahost.com.br/cinecatastrofe/cinecatastrofe/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/LTBt7xU.png" group-title="FILMES",CINE PLAY
+https://painel.cineplaytv.help/live/live.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/quX5jy5.png" group-title="FILMES",TVNA FILMES
 https://stmv6.voxtvhd.com.br/tvnafilmes/tvnafilmes/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/sIPFb9I.png" group-title="FILMES",MEGA ONE TV
