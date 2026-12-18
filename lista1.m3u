@@ -678,6 +678,8 @@ https://stmv3.webtvninjas.com.br/tvguaiuba/tvguaiuba/playlist.m3u8
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/KW9Mal9.png" group-title="BRASIL", SWT TV
 https://srv2.zcast.com.br/edgard4915/edgard4915/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/7TnY7ea.png" group-title="BRASIL", FEIRAO TV
+https://feiraotv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/q2P1I9m.png" group-title="BRASIL", TV REGIONAL PAULISTA
 https://stmv1.voxtvhd.com.br/4430/4430/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/is6XRXb.png" group-title="BRASIL", TV INTERIOR
@@ -992,6 +994,8 @@ https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8
 https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/Rsq8i6u.png" group-title="BRASIL", TV MEGA BREJO
 https://video11.logicahost.com.br/megabrejo/megabrejo/main_stream.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/xUGg0tc.png" group-title="BRASIL", VIVA VIDA TV
+https://stmv1.srvif.com/vivavida/vivavida/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/lFW6DFa.png" group-title="TELEVENDAS", TV GAZIN
 https://video09.logicahost.com.br/tvgazin/tvgazin/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/jamWg47.png" group-title="TELEVENDAS", TV CAR
@@ -1031,7 +1035,7 @@ https://video01.brascast.com/rede1220/rede1220/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/Rsq8i6u.png" group-title="DESENHOS",CARTOON NETWORK
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/yxx1AeT.png" group-title="DESENHOS",TOONCAST WEB TV
-https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
+https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/upYjv2W.png" group-title="DESENHOS",NBX TV KIDS
 https://stmv4.voxtvhd.com.br/bnxkids/bnxkids/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/4GV2Zop.png" group-title="DESENHOS",URBAN KIDS
