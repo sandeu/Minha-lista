@@ -245,7 +245,7 @@ https://video03.logicahost.com.br/forum02/forum02/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/XAG24uk.png" group-title="BRASIL",TVL NEWS
 https://cdn-luzilandi-10589.ciclano.io:1443/luzilandi-10589/luzilandi-10589/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/8HiuOqf.png" group-title="BRASIL",ALPHA CHANNEL
-https://isaocorp.cloudecast.com/alphachannel/index.m3u8
+https://isaocorp.cloudecast.com/alphachannel/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/uxIZxYF.png" group-title="BRASIL", SUPERFINANCAS
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=17293&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_br&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1
 #EXTINF:-1 tvg-logo="https://imgur.com/lfn2Clb.png" group-title="BRASIL", PORTO ALEGRE 24 HS
@@ -624,6 +624,8 @@ https://isaocorp.cloudecast.com/tv3fronteiras/index.fmp4.m3u8
 https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8
 #EXTINF: -1 tvg-logo="https://imgur.com/davbBNf.png" group-title="BRASIL", REVIVA TV
 https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
+#EXTINF: -1 tvg-logo="https://imgur.com/EJKSLAP.png" group-title="BRASIL", TV ACERVO
+https://183.giatvcdn.com/giatvplayout7/giatv-211141/tracks-v1a1/mono.ts.m3u8
 #EXTINF: -1 tvg-logo="https://imgur.com/cf6CUbU.png" group-title="BRASIL", CANAL N
 https://stmv.webtvninjas.com.br/canaln5188/canaln5188/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/U9WYLMU.png" group-title="BRASIL", BRKS TV
@@ -684,6 +686,8 @@ https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 https://srv2.zcast.com.br/edgard4915/edgard4915/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/7TnY7ea.png" group-title="BRASIL", FEIRAO TV
 https://feiraotv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/yhVDMsp.png" group-title="BRASIL", TV OLHO DAGUA
+https://video08.logicahost.com.br/tvolhodagua/tvolhodagua/main_stream.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/q2P1I9m.png" group-title="BRASIL", TV REGIONAL PAULISTA
 https://stmv1.voxtvhd.com.br/4430/4430/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/is6XRXb.png" group-title="BRASIL", TV INTERIOR
