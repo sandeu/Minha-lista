@@ -244,6 +244,8 @@ https://pb-k6qlbl6pc1xqh.akamaized.net/TVTNews.m3u8
 https://video03.logicahost.com.br/forum02/forum02/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/XAG24uk.png" group-title="BRASIL",TVL NEWS
 https://cdn-luzilandi-10589.ciclano.io:1443/luzilandi-10589/luzilandi-10589/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/8Q4XPZD.png" group-title="BRASIL", TV NBT
+https://stmv2.srvif.com/nortebrtv/nortebrtv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/8HiuOqf.png" group-title="BRASIL",ALPHA CHANNEL
 https://isaocorp.cloudecast.com/alphachannel/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/uxIZxYF.png" group-title="BRASIL", SUPERFINANCAS
@@ -312,8 +314,6 @@ https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 https://cpbr.appflux.com.br:2000/hls/tvcilive/tvcilive.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/Jxpnme8.png" group-title="BRASIL",NGT 
 https://isaocorp.cloudecast.com/ngt/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/8Q4XPZD.png" group-title="BRASIL", TV NBT
-https://stmv2.srvif.com/nortebrtv/nortebrtv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/61OG2Sp.png" group-title="BRASIL", REDE H
 https://hls.assistaredeh.melhor.cloud/hls/live.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/G6356KK.png" group-title="BRASIL", CANAL LIKE
