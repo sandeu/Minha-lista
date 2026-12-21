@@ -319,7 +319,7 @@ https://hls.assistaredeh.melhor.cloud/hls/live.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/G6356KK.png" group-title="BRASIL", CANAL LIKE
 https://cnl-cl-samsung.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/Ntv5Iwh.png" group-title="BRASIL", CANAL DO ARTESANATO
-https://ogc-cda-tcl-roku-syndication.otteravision.com/ogc/cda/cda.m3u8
+https://ogc-cda.otteravision.com/ogc/cda/cda.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/JMYR5Fc.png" group-title="BRASIL", MANUAL DO MUNDO
 https://ab8782e7.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTWFudWFsZG9NdW5kb19ITFM/master.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/P4bUsMm.png" group-title="BRASIL", TV PS
@@ -1244,6 +1244,8 @@ https://stmv1.transmissaodigital.com/tvatitudenew/tvatitudenew/playlist.m3u8
 https://video04.logicahost.com.br/augeesportes/augeesportes/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/fodoMB8.png" group-title="ESPORTES", NATIONAL SPORTS CHANNEL
 https://cdn-5.nxplay.com.br/PLAYOUT_02_NSC/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/r0MjB6B.png" group-title="ESPORTES", FISH TV
+https://63aedfd7.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTmV3Y28tRmlzaFRWX0hMUw/master.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/oqDDko4.png" group-title="ESPORTES", TV DA PESCA
 https://isaocorp.cloudecast.com/tvdapesca/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/snanN4k.png" group-title="ESPORTES",UNIQUE SPORTS 1
