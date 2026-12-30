@@ -672,6 +672,8 @@ https://stmv1.srvif.com/ferrera/ferrera/playlist.m3u8
 https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/qUiPZiw.png" group-title="BRASIL", CARAVANA PLAY
 https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/qWasCOS.png" group-title="BRASIL", X TV
+https://stmv8.samcast.com.br/cleusa3086/cleusa3086/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/QB0ozfs.png" group-title="BRASIL", TV GALINHA CHOCA
 https://stmv4.voxtvhd.com.br/tvgalinhachoca/tvgalinhachoca/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/Tgghe8k.png" group-title="BRASIL",TV DIFUSAO
@@ -1012,6 +1014,12 @@ https://stmv1.srvif.com/vivavida/vivavida/playlist.m3u8
 https://video10.logicahost.com.br/culturaltvhd/culturaltvhd/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/1TQOiUB.png" group-title="BRASIL", CACHOEIRINHA STREAMING
 https://srv3.zcast.com.br/clictribuna/clictribuna/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/9rElw5G.png" group-title="BRASIL", LA DESCARGA TV
+https://video.udwn.net:19360/ladescargatv/ladescargatv.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/U8erZ7b.png" group-title="BRASIL", ESPIA TV
+https://video11.logicahost.com.br/espiatv/espiatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/NVcRsAq.png" group-title="BRASIL", REDE TV MANCHETE
+https://stmv3.voxtvhd.com.br/tvrtv/tvrtv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/lFW6DFa.png" group-title="TELEVENDAS", TV GAZIN
 https://video09.logicahost.com.br/tvgazin/tvgazin/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/jamWg47.png" group-title="TELEVENDAS", TV CAR
