@@ -1334,6 +1334,8 @@ https://amg17334-amg17334c1-plex-us-6729.playouts.now.amagi.tv/playlist/amg17334
 https://amg00735-amg00735c7-tcl-us-3621.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/AkKvT3q.png" group-title="ESPORTES", WOMENS SPORTS NETWORK
 https://faststudios-womensnetwork-tcl.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/pUjlWuX.png" group-title="ESPORTES", SWERVE SPORTS
+https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/CqgmQAU.png" group-title="ESPORTES",NITRO CIRCUS
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992252
 #EXTINF:-1 tvg-logo="https://imgur.com/yaJId5N.png" group-title="ESPORTES",STRONGMAN CHAMPIONS LEAGUE
@@ -1774,7 +1776,7 @@ https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=misty_sl
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/693bd7bc2df9f443e2855c2d/bunnycontent_main.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/tzYimlq.png" group-title="NOVELAS",OS DEZ MANDAMENTOS
 https://cc-38amk5g6kmcpo.akamaized.net/Os_Dez_Mandamentos.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/tzYimlq.png" group-title="NOVELAS",REIS
+#EXTINF:-1 tvg-logo="https://imgur.com/IQefvwU.png" group-title="NOVELAS",REIS
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/Os_Dez_Mandamentos_BR/Os_Dez_Mandamentos.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/gjN1onZ.png" group-title="NOVELAS",MALHACAO FAST
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Malhacao_Fast_BR/Malhacao_Fast.m3u8
