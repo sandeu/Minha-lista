@@ -1022,6 +1022,8 @@ https://srv3.zcast.com.br/clictribuna/clictribuna/playlist.m3u8
 https://video11.logicahost.com.br/espiatv/espiatv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/NVcRsAq.png" group-title="BRASIL", REDE TV MANCHETE
 https://stmv3.voxtvhd.com.br/tvrtv/tvrtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/U8V4aq2.png" group-title="BRASIL", REDE LIVRE
+https://tvgrandenatalhdtv.duckdns.org:3334/hls/redelivretv.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/lFW6DFa.png" group-title="TELEVENDAS", TV GAZIN
 https://video09.logicahost.com.br/tvgazin/tvgazin/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/jamWg47.png" group-title="TELEVENDAS", TV CAR
