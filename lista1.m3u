@@ -104,6 +104,8 @@ https://5a57bda70564a.streamlock.net/tveducadora/tveducadora.sdp/playlist.m3u8
 https://video03.logicahost.com.br/tvmedicina/tvmedicina/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/w3H4Bww.png" group-title="BRASIL",TV BELEZA DENTAL
 https://video05.logicahost.com.br/tvbelezadental/tvbelezadental/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/z5DktwP.png" group-title="BRASIL", TV TERAPIA
+https://stmv1.samcast.com.br/paulo8001/paulo8001/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/EgHTGvn.png" group-title="BRASIL",SPACE TODAY TV
 https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eHbBxDyYany25g-L4QOVH5_l5daXY9tfEZPDJS0YHgpW/a_50acwl5q0f0g.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/zWUCcsJ.png" group-title="BRASIL",TRAVEL+
@@ -1808,6 +1810,8 @@ https://jmp2.uk/rok-0a85a15f5ee75646bf386d3de3083a94.m3u8
 https://amg00658-amg00658c102-canelatv-international-7231.playouts.now.amagi.tv/1080p/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/zjdVQxs.png" group-title="NOVELAS",TV AMOR
 https://jmp2.uk/rok-bdb3cb29453a137748dfaeadae2f9d2b.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/dmmppZO.png" group-title="NOVELAS",TODO NOVELAS
+https://dtsszjrztq9ti.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/c72f0932-db44-4e2b-b586-b6d42ee8063a/3.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/m0PoUfM.png" group-title="NOVELAS",TODO NOVELAS MAS PASSION
 https://jmp2.uk/rok-db95a237643ea0eea113c6c024515df2.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/dIBauGQ.png" group-title="NOVELAS",NOVELAS DE ROMANCE
